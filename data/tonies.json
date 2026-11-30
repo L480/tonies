@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T11:00:09Z",
-  "upstream_commit": "3293ebe",
-  "count": 942,
+  "generated_at": "2026-11-30T11:53:21Z",
+  "upstream_commit": "fdb615b",
+  "count": 943,
   "tonies": [
     {
       "id": "english/all-star-animals-the-golden-whistle-games/soccer",
@@ -6059,6 +6059,15 @@
       "path": "data/tonies/German/Lieblings-Kinderlieder/Spiel- und Bewegungslieder 2 (Neuauflage 2023).nfc",
       "uid": "E0040350236895D9",
       "search": "german lieblings kinderlieder spiel und bewegungslieder 2 neuauflage 2023"
+    },
+    {
+      "id": "german/lieblings-kinderlieder/spiel-und-bewegungslieder-3",
+      "name": "Spiel- und Bewegungslieder 3",
+      "series": "Lieblings-Kinderlieder",
+      "language": "German",
+      "path": "data/tonies/German/Lieblings-Kinderlieder/Spiel- und Bewegungslieder 3.nfc",
+      "uid": "E004035019B1C7DC",
+      "search": "german lieblings kinderlieder spiel und bewegungslieder 3"
     },
     {
       "id": "german/lieblings-kinderlieder/tierlieder",
