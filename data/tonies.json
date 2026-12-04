@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T11:53:21Z",
-  "upstream_commit": "fdb615b",
-  "count": 943,
+  "generated_at": "2026-12-04T03:19:47Z",
+  "upstream_commit": "76b1527",
+  "count": 951,
   "tonies": [
     {
       "id": "english/all-star-animals-the-golden-whistle-games/soccer",
@@ -353,6 +353,15 @@
       "path": "data/tonies/English/CoComelon/Getting Ready with JJ.nfc",
       "uid": "E00403501BF2B5C3",
       "search": "english cocomelon getting ready with jj"
+    },
+    {
+      "id": "english/conservation-crew/bobby-the-sea-turtle",
+      "name": "Bobby the Sea Turtle",
+      "series": "Conservation Crew",
+      "language": "English",
+      "path": "data/tonies/English/Conservation Crew/Bobby the Sea Turtle.nfc",
+      "uid": "E00403501BD74D38",
+      "search": "english conservation crew bobby the sea turtle"
     },
     {
       "id": "english/dc/batman",
@@ -1075,6 +1084,24 @@
       "search": "english jurassic world camp cretaceous"
     },
     {
+      "id": "english/lalalinos/akio-the-best-band-in-bumbaloo",
+      "name": "Akio - The Best Band in Bumbaloo",
+      "series": "Lalalinos",
+      "language": "English",
+      "path": "data/tonies/English/Lalalinos/Akio - The Best Band in Bumbaloo.nfc",
+      "uid": "E00403502111069E",
+      "search": "english lalalinos akio the best band in bumbaloo"
+    },
+    {
+      "id": "english/lalalinos/cosmo-bumbaloo-beats",
+      "name": "Cosmo - Bumbaloo Beats",
+      "series": "Lalalinos",
+      "language": "English",
+      "path": "data/tonies/English/Lalalinos/Cosmo - Bumbaloo Beats.nfc",
+      "uid": "E00403501E269128",
+      "search": "english lalalinos cosmo bumbaloo beats"
+    },
+    {
       "id": "english/lalalinos/scout-move-and-groove",
       "name": "Scout - Move and Groove",
       "series": "Lalalinos",
@@ -1327,6 +1354,15 @@
       "search": "english other brown bear and friends"
     },
     {
+      "id": "english/other/calm-capn-dreambeard",
+      "name": "Calm - Capn Dreambeard",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Calm - Capn Dreambeard.nfc",
+      "uid": "E00403501D58BA14",
+      "search": "english other calm capn dreambeard"
+    },
+    {
       "id": "english/other/carmen-sandiego",
       "name": "Carmen Sandiego",
       "series": "Other",
@@ -1417,6 +1453,15 @@
       "search": "english other favorite masterpieces the nutcracker"
     },
     {
+      "id": "english/other/guess-how-much-i-love-you",
+      "name": "Guess How Much I Love You",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Guess How Much I Love You.nfc",
+      "uid": "E004035026AF2606",
+      "search": "english other guess how much i love you"
+    },
+    {
       "id": "english/other/hollys-christmas-adventure-advent-calendar",
       "name": "Hollys Christmas Adventure Advent Calendar",
       "series": "Other",
@@ -1442,6 +1487,15 @@
       "path": "data/tonies/English/Other/KidNation.nfc",
       "uid": "E00403501BE01EF7",
       "search": "english other kidnation"
+    },
+    {
+      "id": "english/other/make-way-for-ducklings",
+      "name": "Make Way for Ducklings",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Make Way for Ducklings.nfc",
+      "uid": "E004035020B6BB33",
+      "search": "english other make way for ducklings"
     },
     {
       "id": "english/other/mama-llama",
@@ -1928,6 +1982,24 @@
       "path": "data/tonies/English/Pokemon/Squirtle.nfc",
       "uid": "E00403502AED88A9",
       "search": "english pokemon squirtle"
+    },
+    {
+      "id": "english/roald-dahl/charlie-and-the-chocolate-factory",
+      "name": "Charlie and the Chocolate Factory",
+      "series": "Roald Dahl",
+      "language": "English",
+      "path": "data/tonies/English/Roald Dahl/Charlie and the Chocolate Factory.nfc",
+      "uid": "E00403501E684977",
+      "search": "english roald dahl charlie and the chocolate factory"
+    },
+    {
+      "id": "english/roald-dahl/revolting-rhymes",
+      "name": "Revolting Rhymes",
+      "series": "Roald Dahl",
+      "language": "English",
+      "path": "data/tonies/English/Roald Dahl/Revolting Rhymes.nfc",
+      "uid": "E00403501C67A9AF",
+      "search": "english roald dahl revolting rhymes"
     },
     {
       "id": "english/sesame-street/abby-cadabby",
