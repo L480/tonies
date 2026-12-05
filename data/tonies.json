@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T03:19:47Z",
-  "upstream_commit": "76b1527",
-  "count": 951,
+  "generated_at": "2026-12-05T10:54:57Z",
+  "upstream_commit": "bbd4b69",
+  "count": 955,
   "tonies": [
     {
       "id": "english/all-star-animals-the-golden-whistle-games/soccer",
@@ -850,6 +850,15 @@
       "search": "english disney the muppets kermit frog"
     },
     {
+      "id": "english/disney-the-muppets/miss-piggy",
+      "name": "Miss Piggy",
+      "series": "Disney the Muppets",
+      "language": "English",
+      "path": "data/tonies/English/Disney the Muppets/Miss Piggy.nfc",
+      "uid": "E00403501F04EC36",
+      "search": "english disney the muppets miss piggy"
+    },
+    {
       "id": "english/disney/frozen/elsa",
       "name": "Elsa",
       "series": "Disney/Frozen",
@@ -1480,6 +1489,15 @@
       "search": "english other hot wheels"
     },
     {
+      "id": "english/other/karmas-world",
+      "name": "Karmas World",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Karmas World.nfc",
+      "uid": "E004035017133CB8",
+      "search": "english other karmas world"
+    },
+    {
       "id": "english/other/kidnation",
       "name": "KidNation",
       "series": "Other",
@@ -1750,6 +1768,15 @@
       "search": "english other tiny chef"
     },
     {
+      "id": "english/other/vanessa-brantley-newton-grandmas-purse-and-other-stories",
+      "name": "Vanessa Brantley-Newton - Grandmas Purse and Other Stories",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Vanessa Brantley-Newton - Grandmas Purse and Other Stories.nfc",
+      "uid": "E00403501BD0B088",
+      "search": "english other vanessa brantley newton grandmas purse and stories"
+    },
+    {
       "id": "english/other/wicked",
       "name": "Wicked",
       "series": "Other",
@@ -1757,6 +1784,15 @@
       "path": "data/tonies/English/Other/Wicked.nfc",
       "uid": "E0040350299DD531",
       "search": "english other wicked"
+    },
+    {
+      "id": "english/other/word-party-presents-math",
+      "name": "Word Party Presents - Math!",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Word Party Presents - Math!.nfc",
+      "uid": "E00403501CA19297",
+      "search": "english other word party presents math"
     },
     {
       "id": "english/paw-patrol-jungle-pups/jungle-pups-chase",
