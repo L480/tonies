@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T10:54:57Z",
-  "upstream_commit": "bbd4b69",
-  "count": 955,
+  "generated_at": "2026-12-11T18:23:14Z",
+  "upstream_commit": "aac4e7c",
+  "count": 972,
   "tonies": [
     {
       "id": "english/all-star-animals-the-golden-whistle-games/soccer",
@@ -193,6 +193,42 @@
       "search": "english clever tonies set animal world wildlife in the woods mighty mangroves"
     },
     {
+      "id": "english/clever-tonies-set/cool-jobs/a-day-as-a-doctor-doctor",
+      "name": "A Day as a Doctor (Doctor)",
+      "series": "Clever Tonies Set/Cool Jobs",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Cool Jobs/A Day as a Doctor (Doctor).nfc",
+      "uid": "E00403502716C16F",
+      "search": "english clever tonies set cool jobs a day as doctor"
+    },
+    {
+      "id": "english/clever-tonies-set/cool-jobs/a-passion-for-pizza-pizza-maker",
+      "name": "A Passion for Pizza (Pizza Maker)",
+      "series": "Clever Tonies Set/Cool Jobs",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Cool Jobs/A Passion for Pizza (Pizza Maker).nfc",
+      "uid": "E004035026659094",
+      "search": "english clever tonies set cool jobs a passion for pizza maker"
+    },
+    {
+      "id": "english/clever-tonies-set/cool-jobs/capturing-the-wild-wildlife-photographer",
+      "name": "Capturing the Wild (Wildlife Photographer)",
+      "series": "Clever Tonies Set/Cool Jobs",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Cool Jobs/Capturing the Wild (Wildlife Photographer).nfc",
+      "uid": "E004035027D495C6",
+      "search": "english clever tonies set cool jobs capturing the wild wildlife photographer"
+    },
+    {
+      "id": "english/clever-tonies-set/cool-jobs/defying-gravity-rocket-scientist",
+      "name": "Defying Gravity (Rocket Scientist)",
+      "series": "Clever Tonies Set/Cool Jobs",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Cool Jobs/Defying Gravity (Rocket Scientist).nfc",
+      "uid": "E004035027D4D990",
+      "search": "english clever tonies set cool jobs defying gravity rocket scientist"
+    },
+    {
       "id": "english/clever-tonies-set/crayola-art-adventures/faces",
       "name": "Faces",
       "series": "Clever Tonies Set/Crayola Art Adventures",
@@ -247,6 +283,15 @@
       "search": "english clever tonies set danny go dance party"
     },
     {
+      "id": "english/clever-tonies-set/inventions/electricity",
+      "name": "Electricity",
+      "series": "Clever Tonies Set/Inventions",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Inventions/Electricity.nfc",
+      "uid": "E0040350225832E6",
+      "search": "english clever tonies set inventions electricity"
+    },
+    {
       "id": "english/clever-tonies-set/inventions/flight",
       "name": "Flight",
       "series": "Clever Tonies Set/Inventions",
@@ -254,6 +299,15 @@
       "path": "data/tonies/English/Clever Tonies Set/Inventions/Flight.nfc",
       "uid": "E004035021AAEB05",
       "search": "english clever tonies set inventions flight"
+    },
+    {
+      "id": "english/clever-tonies-set/inventions/printing-press",
+      "name": "Printing Press",
+      "series": "Clever Tonies Set/Inventions",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Inventions/Printing Press.nfc",
+      "uid": "E0040350225DA805",
+      "search": "english clever tonies set inventions printing press"
     },
     {
       "id": "english/clever-tonies-set/inventions/the-internet",
@@ -272,6 +326,24 @@
       "path": "data/tonies/English/Clever Tonies Set/Kids Comedy/Joke Telling.nfc",
       "uid": "E004035021A74C46",
       "search": "english clever tonies set kids comedy joke telling"
+    },
+    {
+      "id": "english/clever-tonies-set/kids-comedy/knock-knock-jokes",
+      "name": "Knock-Knock Jokes",
+      "series": "Clever Tonies Set/Kids Comedy",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Kids Comedy/Knock-Knock Jokes.nfc",
+      "uid": "E00403501E82C12D",
+      "search": "english clever tonies set kids comedy knock jokes"
+    },
+    {
+      "id": "english/clever-tonies-set/kids-comedy/pranks",
+      "name": "Pranks",
+      "series": "Clever Tonies Set/Kids Comedy",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Kids Comedy/Pranks.nfc",
+      "uid": "E00403501F8F16EE",
+      "search": "english clever tonies set kids comedy pranks"
     },
     {
       "id": "english/clever-tonies-set/kids-comedy/riddles",
@@ -299,6 +371,42 @@
       "path": "data/tonies/English/Clever Tonies Set/Musicians/Trailblazers.nfc",
       "uid": "E0040350225BD6D0",
       "search": "english clever tonies set musicians trailblazers"
+    },
+    {
+      "id": "english/clever-tonies-set/rebel-girls-creators-series/the-artist",
+      "name": "The Artist",
+      "series": "Clever Tonies Set/Rebel Girls Creators Series",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Rebel Girls Creators Series/The Artist.nfc",
+      "uid": "E0040350235A5E12",
+      "search": "english clever tonies set rebel girls creators series the artist"
+    },
+    {
+      "id": "english/clever-tonies-set/rebel-girls-creators-series/the-musician",
+      "name": "The Musician",
+      "series": "Clever Tonies Set/Rebel Girls Creators Series",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Rebel Girls Creators Series/The Musician.nfc",
+      "uid": "E0040350225BB9F1",
+      "search": "english clever tonies set rebel girls creators series the musician"
+    },
+    {
+      "id": "english/clever-tonies-set/rebel-girls-creators-series/the-performer",
+      "name": "The Performer",
+      "series": "Clever Tonies Set/Rebel Girls Creators Series",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Rebel Girls Creators Series/The Performer.nfc",
+      "uid": "E0040350235AFB3A",
+      "search": "english clever tonies set rebel girls creators series the performer"
+    },
+    {
+      "id": "english/clever-tonies-set/rebel-girls-creators-series/the-writer",
+      "name": "The Writer",
+      "series": "Clever Tonies Set/Rebel Girls Creators Series",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Rebel Girls Creators Series/The Writer.nfc",
+      "uid": "E004035023628B53",
+      "search": "english clever tonies set rebel girls creators series the writer"
     },
     {
       "id": "english/clever-tonies-set/space-explorers-club/gas-ice-giants",
@@ -1111,6 +1219,15 @@
       "search": "english lalalinos cosmo bumbaloo beats"
     },
     {
+      "id": "english/lalalinos/mission-cosmo",
+      "name": "Mission Cosmo",
+      "series": "Lalalinos",
+      "language": "English",
+      "path": "data/tonies/English/Lalalinos/Mission Cosmo.nfc",
+      "uid": "E004035027084311",
+      "search": "english lalalinos mission cosmo"
+    },
+    {
       "id": "english/lalalinos/scout-move-and-groove",
       "name": "Scout - Move and Groove",
       "series": "Lalalinos",
@@ -1129,6 +1246,15 @@
       "search": "english magic tree house dinosaurs before dark"
     },
     {
+      "id": "english/magic-tree-house/mummies-in-the-morning",
+      "name": "Mummies in the Morning",
+      "series": "Magic Tree House",
+      "language": "English",
+      "path": "data/tonies/English/Magic Tree House/Mummies in the Morning.nfc",
+      "uid": "E00403502C27A903",
+      "search": "english magic tree house mummies in the morning"
+    },
+    {
       "id": "english/magic-tree-house/pirates-past-noon",
       "name": "Pirates Past Noon",
       "series": "Magic Tree House",
@@ -1136,6 +1262,15 @@
       "path": "data/tonies/English/Magic Tree House/Pirates Past Noon.nfc",
       "uid": "E0040350257B84F2",
       "search": "english magic tree house pirates past noon"
+    },
+    {
+      "id": "english/magic-tree-house/the-knight-at-dawn",
+      "name": "The Knight at Dawn",
+      "series": "Magic Tree House",
+      "language": "English",
+      "path": "data/tonies/English/Magic Tree House/The Knight at Dawn.nfc",
+      "uid": "E00403502C20334D",
+      "search": "english magic tree house the knight at dawn"
     },
     {
       "id": "english/marvel/captain-america",
@@ -1507,6 +1642,15 @@
       "search": "english other kidnation"
     },
     {
+      "id": "english/other/maestro",
+      "name": "Maestro",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Maestro.nfc",
+      "uid": "E00403501CD0DD76",
+      "search": "english other maestro"
+    },
+    {
       "id": "english/other/make-way-for-ducklings",
       "name": "Make Way for Ducklings",
       "series": "Other",
@@ -1523,6 +1667,15 @@
       "path": "data/tonies/English/Other/Mama Llama.nfc",
       "uid": "E00403501C0A0A38",
       "search": "english other mama llama"
+    },
+    {
+      "id": "english/other/mia",
+      "name": "Mia",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Mia.nfc",
+      "uid": "E00403501D636DF0",
+      "search": "english other mia"
     },
     {
       "id": "english/other/mister-rogers-neighborhood",
