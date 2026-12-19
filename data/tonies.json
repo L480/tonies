@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T18:23:14Z",
-  "upstream_commit": "aac4e7c",
-  "count": 972,
+  "generated_at": "2026-12-19T08:07:13Z",
+  "upstream_commit": "60c5ff3",
+  "count": 1002,
   "tonies": [
     {
       "id": "english/all-star-animals-the-golden-whistle-games/soccer",
@@ -265,22 +265,40 @@
       "search": "english clever tonies set crayola art adventures squiggles"
     },
     {
-      "id": "english/clever-tonies-set/danny-go/danny-go-adventure-beats",
-      "name": "Danny Go - Adventure Beats",
+      "id": "english/clever-tonies-set/danny-go/danny-go-adventure-beats-1",
+      "name": "Danny Go - Adventure Beats 1",
       "series": "Clever Tonies Set/Danny Go",
       "language": "English",
-      "path": "data/tonies/English/Clever Tonies Set/Danny Go/Danny Go - Adventure Beats.nfc",
-      "uid": "E00403502A8FEE86",
-      "search": "english clever tonies set danny go adventure beats"
+      "path": "data/tonies/English/Clever Tonies Set/Danny Go/Danny Go - Adventure Beats 1.nfc",
+      "uid": "E00403502C38367E",
+      "search": "english clever tonies set danny go adventure beats 1"
     },
     {
-      "id": "english/clever-tonies-set/danny-go/danny-go-dance-party",
-      "name": "Danny Go - Dance Party",
+      "id": "english/clever-tonies-set/danny-go/danny-go-adventure-beats-2",
+      "name": "Danny Go - Adventure Beats 2",
       "series": "Clever Tonies Set/Danny Go",
       "language": "English",
-      "path": "data/tonies/English/Clever Tonies Set/Danny Go/Danny Go - Dance Party.nfc",
+      "path": "data/tonies/English/Clever Tonies Set/Danny Go/Danny Go - Adventure Beats 2.nfc",
+      "uid": "E00403502B1A7F3B",
+      "search": "english clever tonies set danny go adventure beats 2"
+    },
+    {
+      "id": "english/clever-tonies-set/danny-go/danny-go-dance-party-1",
+      "name": "Danny Go - Dance Party 1",
+      "series": "Clever Tonies Set/Danny Go",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Danny Go/Danny Go - Dance Party 1.nfc",
+      "uid": "E00403502BDCD571",
+      "search": "english clever tonies set danny go dance party 1"
+    },
+    {
+      "id": "english/clever-tonies-set/danny-go/danny-go-dance-party-2",
+      "name": "Danny Go - Dance Party 2",
+      "series": "Clever Tonies Set/Danny Go",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Danny Go/Danny Go - Dance Party 2.nfc",
       "uid": "E00403502ACF110B",
-      "search": "english clever tonies set danny go dance party"
+      "search": "english clever tonies set danny go dance party 2"
     },
     {
       "id": "english/clever-tonies-set/inventions/electricity",
@@ -544,6 +562,15 @@
       "search": "english disney beauty the beast"
     },
     {
+      "id": "english/disney/cinderella",
+      "name": "Cinderella",
+      "series": "Disney",
+      "language": "English",
+      "path": "data/tonies/English/Disney/Cinderella.nfc",
+      "uid": "E00403502164D120",
+      "search": "english disney cinderella"
+    },
+    {
       "id": "english/disney/doc-mcstuffins",
       "name": "Doc McStuffins",
       "series": "Disney",
@@ -614,6 +641,15 @@
       "path": "data/tonies/English/Disney/Mickey Mouse.nfc",
       "uid": "E004035021255395",
       "search": "english disney mickey mouse"
+    },
+    {
+      "id": "english/disney/mickey-mouse-clubhouse",
+      "name": "Mickey Mouse Clubhouse",
+      "series": "Disney",
+      "language": "English",
+      "path": "data/tonies/English/Disney/Mickey Mouse Clubhouse.nfc",
+      "uid": "E00403502B56D33F",
+      "search": "english disney mickey mouse clubhouse"
     },
     {
       "id": "english/disney/mickey-mouse-cuddle",
@@ -695,6 +731,15 @@
       "path": "data/tonies/English/Disney/Sleeping Beauty.nfc",
       "uid": "E004035020FE4507",
       "search": "english disney sleeping beauty"
+    },
+    {
+      "id": "english/disney/sofia-the-first-royal-magic",
+      "name": "Sofia the First - Royal Magic",
+      "series": "Disney",
+      "language": "English",
+      "path": "data/tonies/English/Disney/Sofia the First - Royal Magic.nfc",
+      "uid": "E004035026550C9B",
+      "search": "english disney sofia the first royal magic"
     },
     {
       "id": "english/disney/superkitties-ginny",
@@ -1381,6 +1426,33 @@
       "search": "english my first tonies farm pig"
     },
     {
+      "id": "english/my-first-tonies/jungle/monkey",
+      "name": "Monkey",
+      "series": "My First Tonies/Jungle",
+      "language": "English",
+      "path": "data/tonies/English/My First Tonies/Jungle/Monkey.nfc",
+      "uid": "E00403502D1D4D24",
+      "search": "english my first tonies jungle monkey"
+    },
+    {
+      "id": "english/my-first-tonies/jungle/parrot",
+      "name": "Parrot",
+      "series": "My First Tonies/Jungle",
+      "language": "English",
+      "path": "data/tonies/English/My First Tonies/Jungle/Parrot.nfc",
+      "uid": "E00403502D31E08C",
+      "search": "english my first tonies jungle parrot"
+    },
+    {
+      "id": "english/my-first-tonies/jungle/tiger",
+      "name": "Tiger",
+      "series": "My First Tonies/Jungle",
+      "language": "English",
+      "path": "data/tonies/English/My First Tonies/Jungle/Tiger.nfc",
+      "uid": "E00403502AD91D5A",
+      "search": "english my first tonies jungle tiger"
+    },
+    {
       "id": "english/national-geographic-kids/ancient-egypt",
       "name": "Ancient Egypt",
       "series": "National Geographic Kids",
@@ -1469,6 +1541,15 @@
       "path": "data/tonies/English/Other/Baby Shark.nfc",
       "uid": "E00403502B15C5F0",
       "search": "english other baby shark"
+    },
+    {
+      "id": "english/other/barbie-you-can-be-anything",
+      "name": "Barbie - You Can Be Anything",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Barbie - You Can Be Anything.nfc",
+      "uid": "E00403502D1927D4",
+      "search": "english other barbie you can be anything"
     },
     {
       "id": "english/other/blippi",
@@ -2101,6 +2182,15 @@
       "search": "english peppa pig learn with"
     },
     {
+      "id": "english/peppa-pig/my-first-album",
+      "name": "My First Album",
+      "series": "Peppa Pig",
+      "language": "English",
+      "path": "data/tonies/English/Peppa Pig/My First Album.nfc",
+      "uid": "E004035020A368F1",
+      "search": "english peppa pig my first album"
+    },
+    {
       "id": "english/peppa-pig/peppa-pig",
       "name": "Peppa Pig",
       "series": "Peppa Pig",
@@ -2470,6 +2560,51 @@
       "search": "french asterix le tour de gaule d"
     },
     {
+      "id": "french/disney/coco",
+      "name": "Coco",
+      "series": "Disney",
+      "language": "French",
+      "path": "data/tonies/French/Disney/Coco.nfc",
+      "uid": "E00403501E034D2D",
+      "search": "french disney coco"
+    },
+    {
+      "id": "french/disney/encanto",
+      "name": "Encanto",
+      "series": "Disney",
+      "language": "French",
+      "path": "data/tonies/French/Disney/Encanto.nfc",
+      "uid": "E00403501FEE336F",
+      "search": "french disney encanto"
+    },
+    {
+      "id": "french/disney/la-belle-et-la-bete",
+      "name": "La Belle Et La Bete",
+      "series": "Disney",
+      "language": "French",
+      "path": "data/tonies/French/Disney/La Belle Et La Bete.nfc",
+      "uid": "E0040350228DBCB2",
+      "search": "french disney la belle et bete"
+    },
+    {
+      "id": "french/disney/la-maison-de-mickey-mickey",
+      "name": "La Maison de Mickey Mickey",
+      "series": "Disney",
+      "language": "French",
+      "path": "data/tonies/French/Disney/La Maison de Mickey Mickey.nfc",
+      "uid": "E004035026F7E9B5",
+      "search": "french disney la maison de mickey"
+    },
+    {
+      "id": "french/disney/la-reine-des-neiges",
+      "name": "La Reine des Neiges",
+      "series": "Disney",
+      "language": "French",
+      "path": "data/tonies/French/Disney/La Reine des Neiges.nfc",
+      "uid": "E00403502120352F",
+      "search": "french disney la reine des neiges"
+    },
+    {
       "id": "french/disney/le-livre-de-la-jungle",
       "name": "Le Livre de la Jungle",
       "series": "Disney",
@@ -2477,6 +2612,15 @@
       "path": "data/tonies/French/Disney/Le Livre de la Jungle.nfc",
       "uid": "E00403501EAC2B72",
       "search": "french disney le livre de la jungle"
+    },
+    {
+      "id": "french/disney/lilo-et-stitch",
+      "name": "Lilo et Stitch",
+      "series": "Disney",
+      "language": "French",
+      "path": "data/tonies/French/Disney/Lilo et Stitch.nfc",
+      "uid": "E00403502047C0D4",
+      "search": "french disney lilo et stitch"
     },
     {
       "id": "french/disney/mulan",
@@ -2497,6 +2641,60 @@
       "search": "french disney vaiana"
     },
     {
+      "id": "french/disney/zootopie",
+      "name": "Zootopie",
+      "series": "Disney",
+      "language": "French",
+      "path": "data/tonies/French/Disney/Zootopie.nfc",
+      "uid": "E004035023F9C306",
+      "search": "french disney zootopie"
+    },
+    {
+      "id": "french/la-maison-de-gabby/marine",
+      "name": "Marine",
+      "series": "La Maison de Gabby",
+      "language": "French",
+      "path": "data/tonies/French/La Maison de Gabby/Marine.nfc",
+      "uid": "E00403502422C222",
+      "search": "french la maison de gabby marine"
+    },
+    {
+      "id": "french/la-maison-de-gabby/ptichou",
+      "name": "ptichou",
+      "series": "La Maison de Gabby",
+      "language": "French",
+      "path": "data/tonies/French/La Maison de Gabby/ptichou.nfc",
+      "uid": "E004035026035154",
+      "search": "french la maison de gabby ptichou"
+    },
+    {
+      "id": "french/la-journee-de-leo/mes-petits-rituels-en-chansons",
+      "name": "Mes Petits Rituels en Chansons",
+      "series": "La journee de Leo",
+      "language": "French",
+      "path": "data/tonies/French/La journee de Leo/Mes Petits Rituels en Chansons.nfc",
+      "uid": "E00403502340AE7E",
+      "search": "french la journee de leo mes petits rituels en chansons"
+    },
+    {
+      "id": "french/les-copains-du-dodo/doudou-baleine",
+      "name": "Doudou Baleine",
+      "series": "Les Copains du Dodo",
+      "language": "French",
+      "path": "data/tonies/French/Les Copains du Dodo/Doudou Baleine.nfc",
+      "uid": "E004035022507D75",
+      "search": "french les copains du dodo doudou baleine"
+    },
+    {
+      "id": "french/other/a-mimer",
+      "name": "A Mimer",
+      "series": "Other",
+      "language": "French",
+      "path": "data/tonies/French/Other/A Mimer.nfc",
+      "uid": "E00403502411D784",
+      "search": "french other a mimer"
+    },
+    {
       "id": "french/other/gus-le-chevalier-minus",
       "name": "Gus Le Chevalier Minus",
       "series": "Other",
@@ -2504,6 +2702,15 @@
       "path": "data/tonies/French/Other/Gus Le Chevalier Minus.nfc",
       "uid": "E004035021BCC5B6",
       "search": "french other gus le chevalier minus"
+    },
+    {
+      "id": "french/other/histoires-douces-pour-rever",
+      "name": "Histoires Douces Pour Rever",
+      "series": "Other",
+      "language": "French",
+      "path": "data/tonies/French/Other/Histoires Douces Pour Rever.nfc",
+      "uid": "E00403501DB34AF9",
+      "search": "french other histoires douces pour rever"
     },
     {
       "id": "french/other/les-fables-de-la-fontaine",
@@ -2567,6 +2774,69 @@
       "path": "data/tonies/French/Other/Simon - SuperLapin.nfc",
       "uid": "E00403501D643643",
       "search": "french other simon superlapin"
+    },
+    {
+      "id": "french/other/je-decouvre-avec-timothe",
+      "name": "je decouvre avec timothe",
+      "series": "Other",
+      "language": "French",
+      "path": "data/tonies/French/Other/je decouvre avec timothe.nfc",
+      "uid": "E004035025CD84FB",
+      "search": "french other je decouvre avec timothe"
+    },
+    {
+      "id": "french/pat-patrouille/chase-jungle-pups",
+      "name": "Chase Jungle Pups",
+      "series": "Pat Patrouille",
+      "language": "French",
+      "path": "data/tonies/French/Pat Patrouille/Chase Jungle Pups.nfc",
+      "uid": "E004035023BCC9E3",
+      "search": "french pat patrouille chase jungle pups"
+    },
+    {
+      "id": "french/peppa-pig/histoire-du-soir",
+      "name": "Histoire du Soir",
+      "series": "Peppa Pig",
+      "language": "French",
+      "path": "data/tonies/French/Peppa Pig/Histoire du Soir.nfc",
+      "uid": "E0040350221A8F0D",
+      "search": "french peppa pig histoire du soir"
+    },
+    {
+      "id": "french/peppa-pig/sur-la-route-avec-peppa",
+      "name": "Sur La Route Avec Peppa",
+      "series": "Peppa Pig",
+      "language": "French",
+      "path": "data/tonies/French/Peppa Pig/Sur La Route Avec Peppa.nfc",
+      "uid": "E0040350203A72D3",
+      "search": "french peppa pig sur la route avec"
+    },
+    {
+      "id": "french/petit-ours-brun/petit-ours-brun-vol-2",
+      "name": "Petit Ours Brun (vol 2)",
+      "series": "Petit Ours Brun",
+      "language": "French",
+      "path": "data/tonies/French/Petit Ours Brun/Petit Ours Brun (vol 2).nfc",
+      "uid": "E0040350267C84CC",
+      "search": "french petit ours brun vol 2"
+    },
+    {
+      "id": "french/petit-ours-brun/petit-ours-brun-vol-3",
+      "name": "Petit Ours Brun (vol 3)",
+      "series": "Petit Ours Brun",
+      "language": "French",
+      "path": "data/tonies/French/Petit Ours Brun/Petit Ours Brun (vol 3).nfc",
+      "uid": "E0040350261E987E",
+      "search": "french petit ours brun vol 3"
+    },
+    {
+      "id": "french/pokemon/pikachu",
+      "name": "Pikachu",
+      "series": "Pokemon",
+      "language": "French",
+      "path": "data/tonies/French/Pokemon/Pikachu.nfc",
+      "uid": "E00403502A0EA984",
+      "search": "french pokemon pikachu"
     },
     {
       "id": "german/100-woerter-in-den-sprachen-dieser-welt/englisch",
