@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-12-19T08:07:13Z",
-  "upstream_commit": "60c5ff3",
-  "count": 1002,
+  "generated_at": "2026-12-23T08:54:05Z",
+  "upstream_commit": "19fb506",
+  "count": 1043,
   "tonies": [
+    {
+      "id": "english/a-series-of-unfortunate-events/the-bad-beginning",
+      "name": "The Bad Beginning",
+      "series": "A Series of Unfortunate Events",
+      "language": "English",
+      "path": "data/tonies/English/A Series of Unfortunate Events/The Bad Beginning.nfc",
+      "uid": "E00403502E0EC20A",
+      "search": "english a series of unfortunate events the bad beginning"
+    },
+    {
+      "id": "english/a-series-of-unfortunate-events/the-miserable-mill",
+      "name": "The Miserable Mill",
+      "series": "A Series of Unfortunate Events",
+      "language": "English",
+      "path": "data/tonies/English/A Series of Unfortunate Events/The Miserable Mill.nfc",
+      "uid": "E00403502E8FEFA5",
+      "search": "english a series of unfortunate events the miserable mill"
+    },
+    {
+      "id": "english/a-series-of-unfortunate-events/the-reptile-room",
+      "name": "The Reptile Room",
+      "series": "A Series of Unfortunate Events",
+      "language": "English",
+      "path": "data/tonies/English/A Series of Unfortunate Events/The Reptile Room.nfc",
+      "uid": "E00403502E92AC1B",
+      "search": "english a series of unfortunate events the reptile room"
+    },
+    {
+      "id": "english/a-series-of-unfortunate-events/the-wide-window",
+      "name": "The Wide Window",
+      "series": "A Series of Unfortunate Events",
+      "language": "English",
+      "path": "data/tonies/English/A Series of Unfortunate Events/The Wide Window.nfc",
+      "uid": "E00403502E538ED1",
+      "search": "english a series of unfortunate events the wide window"
+    },
     {
       "id": "english/all-star-animals-the-golden-whistle-games/soccer",
       "name": "Soccer",
@@ -83,6 +119,78 @@
       "path": "data/tonies/English/Baby Einstein/Farm Explorers.nfc",
       "uid": "E0040350296E3C80",
       "search": "english baby einstein farm explorers"
+    },
+    {
+      "id": "english/baby-sitters-little-sister/karens-kittycat-club",
+      "name": "Karens Kittycat Club",
+      "series": "Baby-Sitters Little Sister",
+      "language": "English",
+      "path": "data/tonies/English/Baby-Sitters Little Sister/Karens Kittycat Club.nfc",
+      "uid": "E00403502E92D7CE",
+      "search": "english baby sitters little sister karens kittycat club"
+    },
+    {
+      "id": "english/baby-sitters-little-sister/karens-roller-skates",
+      "name": "Karens Roller Skates",
+      "series": "Baby-Sitters Little Sister",
+      "language": "English",
+      "path": "data/tonies/English/Baby-Sitters Little Sister/Karens Roller Skates.nfc",
+      "uid": "E00403502E92B564",
+      "search": "english baby sitters little sister karens roller skates"
+    },
+    {
+      "id": "english/baby-sitters-little-sister/karens-witch",
+      "name": "Karens Witch",
+      "series": "Baby-Sitters Little Sister",
+      "language": "English",
+      "path": "data/tonies/English/Baby-Sitters Little Sister/Karens Witch.nfc",
+      "uid": "E00403502E9327B7",
+      "search": "english baby sitters little sister karens witch"
+    },
+    {
+      "id": "english/baby-sitters-little-sister/karens-worst-day",
+      "name": "Karens Worst Day",
+      "series": "Baby-Sitters Little Sister",
+      "language": "English",
+      "path": "data/tonies/English/Baby-Sitters Little Sister/Karens Worst Day.nfc",
+      "uid": "E00403502E575B95",
+      "search": "english baby sitters little sister karens worst day"
+    },
+    {
+      "id": "english/big-nate/big-nate-in-a-class-by-himself",
+      "name": "Big Nate - In a Class by Himself",
+      "series": "Big Nate",
+      "language": "English",
+      "path": "data/tonies/English/Big Nate/Big Nate - In a Class by Himself.nfc",
+      "uid": "E00403502352C61B",
+      "search": "english big nate in a class by himself"
+    },
+    {
+      "id": "english/big-nate/big-nate-goes-for-broke",
+      "name": "Big Nate Goes for Broke",
+      "series": "Big Nate",
+      "language": "English",
+      "path": "data/tonies/English/Big Nate/Big Nate Goes for Broke.nfc",
+      "uid": "E004035021A208F0",
+      "search": "english big nate goes for broke"
+    },
+    {
+      "id": "english/big-nate/big-nate-strikes-again",
+      "name": "Big Nate Strikes Again",
+      "series": "Big Nate",
+      "language": "English",
+      "path": "data/tonies/English/Big Nate/Big Nate Strikes Again.nfc",
+      "uid": "E004035022D44D7A",
+      "search": "english big nate strikes again"
+    },
+    {
+      "id": "english/big-nate/big-nate-on-a-roll",
+      "name": "Big Nate on a Roll",
+      "series": "Big Nate",
+      "language": "English",
+      "path": "data/tonies/English/Big Nate/Big Nate on a Roll.nfc",
+      "uid": "E00403502335CAF2",
+      "search": "english big nate on a roll"
     },
     {
       "id": "english/blaze-the-monster-machines/blaze",
@@ -373,6 +481,24 @@
       "search": "english clever tonies set kids comedy riddles"
     },
     {
+      "id": "english/clever-tonies-set/little-people-big-dreams/music-legends",
+      "name": "Music Legends",
+      "series": "Clever Tonies Set/Little People Big Dreams",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Little People Big Dreams/Music Legends.nfc",
+      "uid": "E00403502936D7A5",
+      "search": "english clever tonies set little people big dreams music legends"
+    },
+    {
+      "id": "english/clever-tonies-set/mixtape/country-music",
+      "name": "Country Music",
+      "series": "Clever Tonies Set/Mixtape",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Mixtape/Country Music.nfc",
+      "uid": "E00403502E1684AD",
+      "search": "english clever tonies set mixtape country music"
+    },
+    {
       "id": "english/clever-tonies-set/musicians/punk-rockers",
       "name": "Punk Rockers",
       "series": "Clever Tonies Set/Musicians",
@@ -389,6 +515,42 @@
       "path": "data/tonies/English/Clever Tonies Set/Musicians/Trailblazers.nfc",
       "uid": "E0040350225BD6D0",
       "search": "english clever tonies set musicians trailblazers"
+    },
+    {
+      "id": "english/clever-tonies-set/numberblocks/hexagon-island",
+      "name": "Hexagon Island",
+      "series": "Clever Tonies Set/Numberblocks",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Numberblocks/Hexagon Island.nfc",
+      "uid": "E00403502E286659",
+      "search": "english clever tonies set numberblocks hexagon island"
+    },
+    {
+      "id": "english/clever-tonies-set/numberblocks/monster-friends-find-a-monster",
+      "name": "Monster Friends (Find a Monster)",
+      "series": "Clever Tonies Set/Numberblocks",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Numberblocks/Monster Friends (Find a Monster).nfc",
+      "uid": "E00403502E2809B1",
+      "search": "english clever tonies set numberblocks monster friends find a"
+    },
+    {
+      "id": "english/clever-tonies-set/numberblocks/space-to-the-moon",
+      "name": "Space (To the Moon)",
+      "series": "Clever Tonies Set/Numberblocks",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Numberblocks/Space (To the Moon).nfc",
+      "uid": "E00403502E27A87C",
+      "search": "english clever tonies set numberblocks space to the moon"
+    },
+    {
+      "id": "english/clever-tonies-set/numberblocks/vehicles-stop-the-train",
+      "name": "Vehicles (Stop the Train)",
+      "series": "Clever Tonies Set/Numberblocks",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Numberblocks/Vehicles (Stop the Train).nfc",
+      "uid": "E00403502E17A68E",
+      "search": "english clever tonies set numberblocks vehicles stop the train"
     },
     {
       "id": "english/clever-tonies-set/rebel-girls-creators-series/the-artist",
@@ -427,6 +589,33 @@
       "search": "english clever tonies set rebel girls creators series the writer"
     },
     {
+      "id": "english/clever-tonies-set/space-explorers-club/asteroids-comets-meteors",
+      "name": "Asteroids, Comets, Meteors",
+      "series": "Clever Tonies Set/Space Explorers Club",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Space Explorers Club/Asteroids, Comets, Meteors.nfc",
+      "uid": "E0040350299CAC96",
+      "search": "english clever tonies set space explorers club asteroids comets meteors"
+    },
+    {
+      "id": "english/clever-tonies-set/space-explorers-club/black-holes",
+      "name": "Black Holes",
+      "series": "Clever Tonies Set/Space Explorers Club",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Space Explorers Club/Black Holes.nfc",
+      "uid": "E00403502C298A5A",
+      "search": "english clever tonies set space explorers club black holes"
+    },
+    {
+      "id": "english/clever-tonies-set/space-explorers-club/galaxies",
+      "name": "Galaxies",
+      "series": "Clever Tonies Set/Space Explorers Club",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Space Explorers Club/Galaxies.nfc",
+      "uid": "E004035029949AC4",
+      "search": "english clever tonies set space explorers club galaxies"
+    },
+    {
       "id": "english/clever-tonies-set/space-explorers-club/gas-ice-giants",
       "name": "Gas & Ice Giants",
       "series": "Clever Tonies Set/Space Explorers Club",
@@ -443,6 +632,15 @@
       "path": "data/tonies/English/Clever Tonies Set/Space Explorers Club/Rocky Planets.nfc",
       "uid": "E00403502B50E7B0",
       "search": "english clever tonies set space explorers club rocky planets"
+    },
+    {
+      "id": "english/clever-tonies-set/space-explorers-club/stars",
+      "name": "Stars",
+      "series": "Clever Tonies Set/Space Explorers Club",
+      "language": "English",
+      "path": "data/tonies/English/Clever Tonies Set/Space Explorers Club/Stars.nfc",
+      "uid": "E00403502C2945FF",
+      "search": "english clever tonies set space explorers club stars"
     },
     {
       "id": "english/clever-tonies-set/space-explorers-club/the-moon",
@@ -569,6 +767,15 @@
       "path": "data/tonies/English/Disney/Cinderella.nfc",
       "uid": "E00403502164D120",
       "search": "english disney cinderella"
+    },
+    {
+      "id": "english/disney/disney-baby-peaceful-piano-sleep-music",
+      "name": "Disney Baby - Peaceful Piano Sleep Music",
+      "series": "Disney",
+      "language": "English",
+      "path": "data/tonies/English/Disney/Disney Baby - Peaceful Piano Sleep Music.nfc",
+      "uid": "E004035028656ABC",
+      "search": "english disney baby peaceful piano sleep music"
     },
     {
       "id": "english/disney/doc-mcstuffins",
@@ -1228,6 +1435,42 @@
       "search": "english favorite tales red riding hood and other fairy tale stories"
     },
     {
+      "id": "english/goosebumps/night-of-the-living-dummy",
+      "name": "Night of the Living Dummy",
+      "series": "Goosebumps",
+      "language": "English",
+      "path": "data/tonies/English/Goosebumps/Night of the Living Dummy.nfc",
+      "uid": "E00403502B52FEDD",
+      "search": "english goosebumps night of the living dummy"
+    },
+    {
+      "id": "english/goosebumps/one-day-at-horrorland",
+      "name": "One Day at HorrorLand",
+      "series": "Goosebumps",
+      "language": "English",
+      "path": "data/tonies/English/Goosebumps/One Day at HorrorLand.nfc",
+      "uid": "E00403502C25E70B",
+      "search": "english goosebumps one day at horrorland"
+    },
+    {
+      "id": "english/goosebumps/say-cheese-and-die",
+      "name": "Say Cheese and Die!",
+      "series": "Goosebumps",
+      "language": "English",
+      "path": "data/tonies/English/Goosebumps/Say Cheese and Die!.nfc",
+      "uid": "E00403502B0AD669",
+      "search": "english goosebumps say cheese and die"
+    },
+    {
+      "id": "english/goosebumps/the-haunted-mask",
+      "name": "The Haunted Mask",
+      "series": "Goosebumps",
+      "language": "English",
+      "path": "data/tonies/English/Goosebumps/The Haunted Mask.nfc",
+      "uid": "E00403502C4A7B2B",
+      "search": "english goosebumps the haunted mask"
+    },
+    {
       "id": "english/gracies-corner/gracies-corner",
       "name": "Gracies Corner",
       "series": "Gracies Corner",
@@ -1235,6 +1478,33 @@
       "path": "data/tonies/English/Gracies Corner/Gracies Corner.nfc",
       "uid": "E00403502687A38F",
       "search": "english gracies corner"
+    },
+    {
+      "id": "english/junie-b-jones/junie-b-jones-and-her-big-fat-mouth",
+      "name": "Junie B. Jones and Her Big Fat Mouth",
+      "series": "Junie B. Jones",
+      "language": "English",
+      "path": "data/tonies/English/Junie B. Jones/Junie B. Jones and Her Big Fat Mouth.nfc",
+      "uid": "E00403502E7392E5",
+      "search": "english junie b jones and her big fat mouth"
+    },
+    {
+      "id": "english/junie-b-jones/junie-b-jones-and-some-sneaky-peeky-spying",
+      "name": "Junie B. Jones and Some Sneaky Peeky Spying",
+      "series": "Junie B. Jones",
+      "language": "English",
+      "path": "data/tonies/English/Junie B. Jones/Junie B. Jones and Some Sneaky Peeky Spying.nfc",
+      "uid": "E00403502E793C39",
+      "search": "english junie b jones and some sneaky peeky spying"
+    },
+    {
+      "id": "english/junie-b-jones/junie-b-jones-and-a-little-monkey-business",
+      "name": "Junie B. Jones and a Little Monkey Business",
+      "series": "Junie B. Jones",
+      "language": "English",
+      "path": "data/tonies/English/Junie B. Jones/Junie B. Jones and a Little Monkey Business.nfc",
+      "uid": "E00403502E73DF2B",
+      "search": "english junie b jones and a little monkey business"
     },
     {
       "id": "english/jurassic-world/camp-cretaceous",
@@ -1390,6 +1660,33 @@
       "search": "english mindfulness yoga with sara the llama"
     },
     {
+      "id": "english/minecraft/the-island",
+      "name": "The Island",
+      "series": "Minecraft",
+      "language": "English",
+      "path": "data/tonies/English/Minecraft/The Island.nfc",
+      "uid": "E0040350257CB65B",
+      "search": "english minecraft the island"
+    },
+    {
+      "id": "english/minecraft/the-mountain",
+      "name": "The Mountain",
+      "series": "Minecraft",
+      "language": "English",
+      "path": "data/tonies/English/Minecraft/The Mountain.nfc",
+      "uid": "E004035026302B96",
+      "search": "english minecraft the mountain"
+    },
+    {
+      "id": "english/minecraft/the-village",
+      "name": "The Village",
+      "series": "Minecraft",
+      "language": "English",
+      "path": "data/tonies/English/Minecraft/The Village.nfc",
+      "uid": "E00403502627E2F1",
+      "search": "english minecraft the village"
+    },
+    {
       "id": "english/moshi/sleepypaws",
       "name": "SleepyPaws",
       "series": "Moshi",
@@ -1397,6 +1694,15 @@
       "path": "data/tonies/English/Moshi/SleepyPaws.nfc",
       "uid": "E004035023340254",
       "search": "english moshi sleepypaws"
+    },
+    {
+      "id": "english/my-first-tonies/construction/dump-truck",
+      "name": "Dump Truck",
+      "series": "My First Tonies/Construction",
+      "language": "English",
+      "path": "data/tonies/English/My First Tonies/Construction/Dump Truck.nfc",
+      "uid": "E00403502C7A633D",
+      "search": "english my first tonies construction dump truck"
     },
     {
       "id": "english/my-first-tonies/farm/cow",
@@ -1642,6 +1948,15 @@
       "search": "english other dino ranch"
     },
     {
+      "id": "english/other/dino-rockstars-the-greatest-band-of-prehistoric-time",
+      "name": "Dino Rockstars - The Greatest Band of Prehistoric Time",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Dino Rockstars - The Greatest Band of Prehistoric Time.nfc",
+      "uid": "E00403502C968725",
+      "search": "english other dino rockstars the greatest band of prehistoric time"
+    },
+    {
       "id": "english/other/doggyland",
       "name": "Doggyland",
       "series": "Other",
@@ -1658,6 +1973,15 @@
       "path": "data/tonies/English/Other/Duck and Goose.nfc",
       "uid": "E00403502249388D",
       "search": "english other duck and goose"
+    },
+    {
+      "id": "english/other/elinor-wonders-why",
+      "name": "Elinor Wonders Why",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/Elinor Wonders Why.nfc",
+      "uid": "E00403501B3A0619",
+      "search": "english other elinor wonders why"
     },
     {
       "id": "english/other/emma-memma",
@@ -1928,6 +2252,15 @@
       "path": "data/tonies/English/Other/The Laurie Berkner Band - Harry the Chipmunks Treasure Hunt.nfc",
       "uid": "E00403502B425CC6",
       "search": "english other the laurie berkner band harry chipmunks treasure hunt"
+    },
+    {
+      "id": "english/other/the-laurie-berkner-band-laurie-berkner-2",
+      "name": "The Laurie Berkner Band - Laurie Berkner 2",
+      "series": "Other",
+      "language": "English",
+      "path": "data/tonies/English/Other/The Laurie Berkner Band - Laurie Berkner 2.nfc",
+      "uid": "E00403502681F31E",
+      "search": "english other the laurie berkner band 2"
     },
     {
       "id": "english/other/the-lion-inside",
@@ -2549,6 +2882,42 @@
       "path": "data/tonies/English/Wild Kratts/Chris Kratt.nfc",
       "uid": "E00403502238D134",
       "search": "english wild kratts chris kratt"
+    },
+    {
+      "id": "english/wings-of-fire/the-dark-secret",
+      "name": "The Dark Secret",
+      "series": "Wings of Fire",
+      "language": "English",
+      "path": "data/tonies/English/Wings of Fire/The Dark Secret.nfc",
+      "uid": "E00403502C371B60",
+      "search": "english wings of fire the dark secret"
+    },
+    {
+      "id": "english/wings-of-fire/the-dragonet-prophecy",
+      "name": "The Dragonet Prophecy",
+      "series": "Wings of Fire",
+      "language": "English",
+      "path": "data/tonies/English/Wings of Fire/The Dragonet Prophecy.nfc",
+      "uid": "E00403502BC16C1E",
+      "search": "english wings of fire the dragonet prophecy"
+    },
+    {
+      "id": "english/wings-of-fire/the-hidden-kingdom",
+      "name": "The Hidden Kingdom",
+      "series": "Wings of Fire",
+      "language": "English",
+      "path": "data/tonies/English/Wings of Fire/The Hidden Kingdom.nfc",
+      "uid": "E00403502C4978B4",
+      "search": "english wings of fire the hidden kingdom"
+    },
+    {
+      "id": "english/wings-of-fire/the-lost-heir",
+      "name": "The Lost Heir",
+      "series": "Wings of Fire",
+      "language": "English",
+      "path": "data/tonies/English/Wings of Fire/The Lost Heir.nfc",
+      "uid": "E00403502B1A5648",
+      "search": "english wings of fire the lost heir"
     },
     {
       "id": "french/asterix/le-tour-de-gaule-d-asterix",
