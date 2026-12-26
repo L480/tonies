@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T08:54:05Z",
-  "upstream_commit": "19fb506",
-  "count": 1043,
+  "generated_at": "2026-12-26T08:48:13Z",
+  "upstream_commit": "b30717f",
+  "count": 1046,
   "tonies": [
     {
       "id": "english/a-series-of-unfortunate-events/the-bad-beginning",
@@ -931,6 +931,15 @@
       "search": "english disney pocahontas"
     },
     {
+      "id": "english/disney/simba-cuddle",
+      "name": "Simba Cuddle",
+      "series": "Disney",
+      "language": "English",
+      "path": "data/tonies/English/Disney/Simba Cuddle.nfc",
+      "uid": "E00403502A98B8C6",
+      "search": "english disney simba cuddle"
+    },
+    {
       "id": "english/disney/sleeping-beauty",
       "name": "Sleeping Beauty",
       "series": "Disney",
@@ -947,6 +956,15 @@
       "path": "data/tonies/English/Disney/Sofia the First - Royal Magic.nfc",
       "uid": "E004035026550C9B",
       "search": "english disney sofia the first royal magic"
+    },
+    {
+      "id": "english/disney/stitch-cuddle",
+      "name": "Stitch Cuddle",
+      "series": "Disney",
+      "language": "English",
+      "path": "data/tonies/English/Disney/Stitch Cuddle.nfc",
+      "uid": "E004035027EE102B",
+      "search": "english disney stitch cuddle"
     },
     {
       "id": "english/disney/superkitties-ginny",
@@ -1505,6 +1523,15 @@
       "path": "data/tonies/English/Junie B. Jones/Junie B. Jones and a Little Monkey Business.nfc",
       "uid": "E00403502E73DF2B",
       "search": "english junie b jones and a little monkey business"
+    },
+    {
+      "id": "english/junie-b-jones/junie-b-jones-and-the-stupid-smelly-bus",
+      "name": "Junie B. Jones and the Stupid Smelly Bus",
+      "series": "Junie B. Jones",
+      "language": "English",
+      "path": "data/tonies/English/Junie B. Jones/Junie B. Jones and the Stupid Smelly Bus.nfc",
+      "uid": "E00403502E796BFD",
+      "search": "english junie b jones and the stupid smelly bus"
     },
     {
       "id": "english/jurassic-world/camp-cretaceous",
